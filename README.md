@@ -2,14 +2,7 @@
 
 ###
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/Balo45-creator/Balo45-creator/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/Balo45-creator/Balo45-creator/languages-output/languages.svg?locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
-
-###
-
-<div data-importer="techs" align="left">
+<div data-importer="techs" align="right">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
@@ -23,7 +16,7 @@
 
 ###
 
-<div data-importer="music" align="right">
+<div data-importer="music" align="center">
   <a href="https://open.spotify.com/user/pedrojsousafreitas">
     <img src="https://spotify-recently-played-readme.vercel.app/api?user=pedrojsousafreitas&count=1&unique=true" alt="Spotify recently played"  />
   </a>
@@ -31,13 +24,7 @@
 
 ###
 
-<br clear="both">
-
-<img data-importer="snake" src="https://raw.githubusercontent.com/Balo45-creator/Balo45-creator/snake-output/snake.svg" alt="Snake animation" />
-
-###
-
-<div data-importer="profile-views" align="right">
+<div data-importer="profile-views" align="center">
   <img data-importer="profile-views" src="https://count.getloli.com/@:Balo45-creator?theme=original-new&padding=7&offset=1&scale=1&align=center&pixelated=1&darkmode=auto"  />
 </div>
 
